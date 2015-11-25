@@ -1,6 +1,3 @@
-
-## c_forth是什么？
-
 c_forth是用C语言编写的FORTH系统。目前的c_forth支持:
 
 1. 核心字;
