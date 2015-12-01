@@ -32,6 +32,7 @@ bye   退出c_forth
 if...else...then   条件分支语句
 if...then   条件分支语句
 for...next  循环语句
+." "  打印字符串
 ```
 
 ## 变量
