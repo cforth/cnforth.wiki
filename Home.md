@@ -17,20 +17,19 @@
 make forth
 ```
 
-## 特性支持
 
-1. 核心字;
+## 使用
 
-2. 定义和使用扩展字;
+求8的阶乘，使用递归实现：
 
-3. `if else then` 控制语句（包含`if then`）;
+```bash
+./forth
 
-4. `for next` 循环语句;
+>>> variable n
+>>> : n@ n @ ;
+>>> : n-- n@ 1 - n ! ;
+>>> : factorial n@ 1 - if n@ n-- myself * else 1 then ; 
+>>> 8 n ! factorial .
 
-5. `$`字定义变量，`!`存入，`@`取出;
-
-6. 从外部读取forth代码（`./forth lib.cf`）;
-
-7. 递归定义扩展词（`myself`）。
-
---------------------
+40320
+```
