@@ -28,8 +28,8 @@ make forth
 >>> variable n
 >>> : n@ n @ ;
 >>> : n-- n@ 1 - n ! ;
->>> : factorial n@ 1 - if n@ n-- myself * else 1 then ; 
->>> 8 n ! factorial .
+>>> : factorial n@ 0 > if n@ n-- myself * else 1 then .s ; 
+>>> 8 n ! factorial
 
 40320
 ```
