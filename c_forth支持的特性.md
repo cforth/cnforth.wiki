@@ -11,6 +11,8 @@ dup    ( n -- n n) 复制栈顶
 swap   ( n1 n2 -- n2 n1) 交换栈顶与次栈顶
 over   ( n1 n2 -- n1 n2 n1) 复制次栈顶
 drop   ( n -- ) 丢弃栈顶
+pick   ( nk..n2 n1 k -- nk..n2 n1 nk ) 复制指定栈位置的数到栈顶
+roll   ( nk..n2 n1 k -- ...n2 n1 nk ) 移动指定栈位置的数到栈顶
 
 >r    ( n -- ) 将数据栈顶压入返回栈
 r>    ( -- n ) 将返回栈顶压入数据栈
@@ -38,7 +40,7 @@ bye   退出c_forth
 : ;   定义扩展字
 if...else...then   条件分支语句
 if...then   条件分支语句
-for...next  循环语句
+do...loop  循环语句
 ." "  打印字符串
 see   查看后面一个扩展词的字符串定义
 ```
