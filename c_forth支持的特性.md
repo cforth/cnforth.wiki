@@ -44,6 +44,8 @@ do...loop  循环语句
 ." "  打印字符串
 see   查看后面一个扩展词的字符串定义
 forget 删除后面一个扩展词的定义
+words 查看Forth词典中所有的词
+load  从外部加载Forth代码文件
 ```
 
 ## 数据结构
@@ -55,7 +57,7 @@ variable  定义变量
 constant 定义常量
 ```
 
-## 从文件读取Forth代码
+## 命令行读取Forth代码
 
 ```bash
 ./forth lib.fs
